@@ -1,0 +1,52 @@
+body{
+background-color:  #70FF7E
+}
+.mavzu{
+    margin: auto;
+    text-align: center;
+    background-color:#001EBD;
+    width:400px;
+    height:116px;
+    padding: top;
+    border-radius: 20px;
+    font-size: 30px
+}
+.main{
+    background-color:#040404;
+    width: 451px;
+     height: 777px;
+    margin-top: 40px;
+    border-radius:20px ;
+    text-align: center;
+    margin-left: 495px ;
+    padding-top: 50px;
+}
+.red{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    border-radius: 150px;
+    border:#28E145 solid 5px;
+    text-align: center;
+    margin-left: 100px;
+}
+.yellow{
+    background-color: #FDE403;
+    width: 200px;
+    height: 200px;
+    border-radius: 150px;
+    border: #28E145 solid 5px;
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.green{
+    background-color: #28E145;
+    width: 200px;
+    height: 200px;
+    border-radius:150px ;
+    border:solid 5px ;
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 20px    ;
+}
